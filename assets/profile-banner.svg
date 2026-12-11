@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Jnanesh N R - Full-Stack Developer and Applied AI Builder</title>
+  <desc id="description">A dark navy banner with a connected-node motif and the tagline Building useful software, thoughtfully.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#1b3550"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66e3c4"/>
+      <stop offset="1" stop-color="#53a8ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".12"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <path d="M770 0h430v300H910c74-48 109-111 67-163C930 73 862 75 770 0Z" fill="#66e3c4" opacity=".08"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".75">
+    <path d="M815 93 940 144l124-47 73 72-112 69-113-31-80 54"/>
+    <path d="m940 144 7 63 78 31m39-141-3 72 73 0"/>
+  </g>
+  <g fill="#13243a" stroke="url(#accent)" stroke-width="3">
+    <circle cx="815" cy="93" r="9"/>
+    <circle cx="940" cy="144" r="12"/>
+    <circle cx="1064" cy="97" r="9"/>
+    <circle cx="1137" cy="169" r="9"/>
+    <circle cx="1025" cy="238" r="11"/>
+    <circle cx="912" cy="207" r="8"/>
+    <circle cx="832" cy="261" r="8"/>
+  </g>
+  <rect x="72" y="58" width="6" height="178" rx="3" fill="url(#accent)"/>
+  <text x="108" y="130" fill="#f3f7fb" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700">Jnanesh N R</text>
+  <text x="110" y="177" fill="#a8c4dd" font-family="Segoe UI, Arial, sans-serif" font-size="23" letter-spacing="2">FULL-STACK DEVELOPER  /  APPLIED AI</text>
+  <text x="110" y="220" fill="#d2dfeb" font-family="Segoe UI, Arial, sans-serif" font-size="19">Building useful software, thoughtfully.</text>
+</svg>
