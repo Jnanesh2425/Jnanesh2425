@@ -69,23 +69,67 @@ Explores AI-assisted report analysis, risk assessment, and doctor-patient commun
 
 More projects: [Placement Preparation Platform](https://github.com/Jnanesh2425/placement-preparation-platform) · [all repositories](https://github.com/Jnanesh2425?tab=repositories)
 
-## Tech Stack
+## Skills & Technologies
+
+### Languages
 
 <p align="center">
-  <strong>Languages &amp; frontend</strong><br />
-  <img src="https://skillicons.dev/icons?i=js,ts,python,react,vite,tailwind&perline=6" alt="JavaScript, TypeScript, Python, React, Vite, and Tailwind CSS" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" />
+  <img alt="C basics" src="https://img.shields.io/badge/C%20(Basics)-A8B9CC?style=flat-square&logo=c&logoColor=white" />
 </p>
 
-<p align="center">
-  <strong>Backend, databases &amp; cloud</strong><br />
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase,aws,docker,jenkins,git,github&perline=5" alt="Node.js, Express, MongoDB, MySQL, Supabase, AWS, Docker, Jenkins, Git, and GitHub" />
-</p>
+### Web Development & Databases
 
 <p align="center">
-  <strong>Applied AI</strong><br />
-  <img src="https://skillicons.dev/icons?i=pytorch,flask&perline=2" alt="PyTorch and Flask" /><br />
-  NLP · DistilBERT · Google Gemini · OCR · Machine Learning
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img alt="React.js" src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img alt="Redux Toolkit" src="https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 </p>
+
+**Also:** REST APIs · JWT authentication
+
+### Machine Learning & Generative AI
+
+<p align="center">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white" />
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+</p>
+
+**Also:** Machine Learning · NLP · Neural Networks · RAG
+
+### Cloud, DevOps & Tools
+
+<p align="center">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img alt="Jupyter Notebook" src="https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+</p>
+
+**AWS services:** EC2 · S3 · IAM · VPC · Route 53 · Lambda · CloudFormation · CloudWatch · AWS CLI  
+**Delivery:** CI/CD
+
+### Testing & Computer Science
+
+Functional testing · Integration testing · API testing · Test case design  
+Data structures & algorithms · OOP · DBMS · Operating systems · Computer networks
 
 ## GitHub
 
